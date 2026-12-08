@@ -7,6 +7,20 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+  <!-- ===== Google Tag Manager ===== -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MGCBKJBJ"></script>
+
+  <!-- ===== Google tag (gtag.js) - Google Ads ===== -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18622901638"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18622901638');
+    gtag('config', 'GTM-MGCBKJBJ');
+  </script>
+
   <style>
     /* ===== إعدادات عامة ===== */
     * {
@@ -56,7 +70,6 @@
       100% { transform: rotate(360deg); }
     }
 
-    /* شعار نصي بسيط (بديل الصورة) */
     .logo-emblem {
       display: inline-block;
       background: #ffd966;
@@ -93,7 +106,6 @@
       backdrop-filter: blur(2px);
     }
 
-    /* ===== بطاقة الرقم الرئيسي ===== */
     .phone-showcase {
       background: rgba(255,255,255,0.12);
       backdrop-filter: blur(5px);
@@ -124,7 +136,6 @@
       color: #cce3ff;
     }
 
-    /* ===== أزرار الاتصال والواتساب ===== */
     .contact-actions {
       display: flex;
       flex-wrap: wrap;
@@ -150,6 +161,7 @@
       border: 2px solid transparent;
       flex: 0 1 auto;
       min-width: 170px;
+      cursor: pointer;
     }
 
     .btn-call {
@@ -177,7 +189,6 @@
       box-shadow: 0 12px 20px rgba(37, 211, 102, 0.5);
     }
 
-    /* تأثير النبض الخفيف للأزرار المهمة */
     .pulse-soft {
       animation: softPulse 2s infinite;
     }
@@ -188,7 +199,6 @@
       100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
     }
 
-    /* ===== قسم الخدمات المصغرة ===== */
     .services-badge {
       display: flex;
       flex-wrap: wrap;
@@ -223,7 +233,6 @@
       font-size: 1.3rem;
     }
 
-    /* ===== كارت التأكيد السفلي ===== */
     .trust-card {
       background: white;
       max-width: 600px;
@@ -263,7 +272,6 @@
       direction: ltr;
     }
 
-    /* ===== الأزرار العائمة ===== */
     .floating-contact {
       position: fixed;
       bottom: 1.5rem;
@@ -285,6 +293,7 @@
       text-decoration: none;
       box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
       transition: transform 0.2s, background 0.2s;
+      cursor: pointer;
     }
 
     .float-call {
@@ -315,7 +324,6 @@
       filter: drop-shadow(0 2px 3px rgba(0,0,0,0.3));
     }
 
-    /* ===== الفوتر ===== */
     .footer-note {
       background: #0e1e2b;
       color: #a7bfd4;
@@ -326,63 +334,27 @@
       margin-top: 1rem;
     }
 
-    /* ===== تجاوب ===== */
     @media (max-width: 600px) {
-      .main-header h1 {
-        font-size: 1.6rem;
-      }
-
-      .phone-number {
-        font-size: 1.7rem;
-      }
-
-      .logo-emblem {
-        font-size: 1.4rem;
-        padding: 0.4rem 1.2rem;
-      }
-
-      .btn {
-        width: 100%;
-        font-size: 1rem;
-        padding: 0.9rem 1rem;
-      }
-
-      .contact-actions {
-        gap: 0.8rem;
-      }
-
-      .trust-card {
-        margin: 0.8rem 1rem 2rem;
-        padding: 1.5rem 1rem;
-      }
-
-      .inline-phone {
-        font-size: 1.6rem;
-      }
-
-      .float-btn {
-        width: 52px;
-        height: 52px;
-      }
-
-      .float-btn svg {
-        width: 28px;
-        height: 28px;
-      }
-
-      .floating-contact {
-        bottom: 1rem;
-        left: 1rem;
-      }
-
-      .badge-item {
-        font-size: 0.9rem;
-        padding: 0.4rem 1rem;
-      }
+      .main-header h1 { font-size: 1.6rem; }
+      .phone-number { font-size: 1.7rem; }
+      .logo-emblem { font-size: 1.4rem; padding: 0.4rem 1.2rem; }
+      .btn { width: 100%; font-size: 1rem; padding: 0.9rem 1rem; }
+      .contact-actions { gap: 0.8rem; }
+      .trust-card { margin: 0.8rem 1rem 2rem; padding: 1.5rem 1rem; }
+      .inline-phone { font-size: 1.6rem; }
+      .float-btn { width: 52px; height: 52px; }
+      .float-btn svg { width: 28px; height: 28px; }
+      .floating-contact { bottom: 1rem; left: 1rem; }
+      .badge-item { font-size: 0.9rem; padding: 0.4rem 1rem; }
     }
   </style>
 </head>
 <body>
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MGCBKJBJ"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
 
   <!-- الهيدر الرئيسي -->
   <header class="main-header">
@@ -392,24 +364,22 @@
     <h1>معلم صحي · سباك محترف</h1>
     <div class="subhead">خدمة سريعة – جودة عالية – أسعار مناسبة</div>
 
-    <!-- عرض الرقم بشكل بارز -->
     <div class="phone-showcase">
       <span class="phone-label">اتصل الآن مباشرة</span>
       <span class="phone-number">95526512</span>
     </div>
 
-    <!-- أزرار الاتصال والواتساب -->
     <div class="contact-actions">
-      <a href="tel:95526512" class="btn btn-call pulse-soft">
+      <a href="tel:95526512" class="btn btn-call pulse-soft" data-track="call">
         📞 اتصل بنا
       </a>
-      <a href="https://wa.me/96595526512" target="_blank" rel="noopener" class="btn btn-wa pulse-soft">
+      <a href="https://wa.me/96595526512" target="_blank" rel="noopener" class="btn btn-wa pulse-soft" data-track="whatsapp">
         💬 واتساب
       </a>
     </div>
   </header>
 
-  <!-- وسوم الخدمات (فني صحي – معلم صحي – سباك) -->
+  <!-- وسوم الخدمات -->
   <div class="services-badge">
     <div class="badge-item"><span>🔧</span> فني صحي</div>
     <div class="badge-item"><span>🛠️</span> معلم صحي</div>
@@ -417,7 +387,7 @@
     <div class="badge-item"><span>📞</span> رقم فني صحي</div>
   </div>
 
-  <!-- كارت يحتوي على الرقم والتأكيد -->
+  <!-- كارت التأكيد -->
   <div class="trust-card">
     <p>
       <span class="highlight">فني صحي</span> متخصص في جميع أعمال السباكة والصيانة
@@ -429,24 +399,65 @@
     </p>
   </div>
 
-  <!-- الأزرار العائمة (اتصال + واتساب) -->
+  <!-- الأزرار العائمة -->
   <div class="floating-contact">
-    <a href="tel:95526512" class="float-btn float-call" title="اتصل بنا الآن">
+    <a href="tel:95526512" class="float-btn float-call" title="اتصل بنا الآن" data-track="call">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
       </svg>
     </a>
-    <a href="https://wa.me/96595526512" target="_blank" rel="noopener" class="float-btn float-wa" title="تواصل واتساب">
+    <a href="https://wa.me/96595526512" target="_blank" rel="noopener" class="float-btn float-wa" title="تواصل واتساب" data-track="whatsapp">
       <svg viewBox="0 0 24 24" fill="currentColor">
         <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
       </svg>
     </a>
   </div>
 
-  <!-- الفوتر -->
   <footer class="footer-note">
     © 2025 فني صحي – سباك محترف | رقم فني صحي: 95526512
   </footer>
+
+  <!-- ===== Event snippet for conversions (Google Ads) ===== -->
+  <script>
+    // التحويل الأساسي لجهة الاتصال (contact conversion)
+    // يتم تفعيله عند الضغط على أي زر اتصال أو واتساب
+
+    function trackConversion() {
+      if (typeof gtag === 'function') {
+        // تحويل جهة الاتصال الأساسي
+        gtag('event', 'conversion', {
+          'send_to': 'AW-18622901638/lDJVCNbB9ccdEIbbi7BF'
+        });
+        // تحويل إضافي (احمد جمعة غالي)
+        gtag('event', 'conversion', {
+          'send_to': 'AW-18622901638/YigOCOKa-McdEIbbi7BF'
+        });
+      }
+    }
+
+    // ربط جميع الأزرار ذات data-track
+    document.addEventListener('DOMContentLoaded', function () {
+      var trackableButtons = document.querySelectorAll('[data-track]');
+      trackableButtons.forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          // تفعيل التحويل دون منع السلوك الافتراضي (الاتصال / فتح واتساب)
+          trackConversion();
+        });
+      });
+    });
+  </script>
+
+  <!-- ===== Page-view conversion (اختياري) – يُفعَّل عند تحميل الصفحة ===== -->
+  <script>
+    // تفعيل حدث التحويل عند تحميل الصفحة (يمكن حذفه إن أردت التحويل فقط عند الضغط)
+    window.addEventListener('load', function () {
+      if (typeof gtag === 'function') {
+        gtag('event', 'conversion', {
+          'send_to': 'AW-18622901638/lDJVCNbB9ccdEIbbi7BF'
+        });
+      }
+    });
+  </script>
 
 </body>
 </html>
