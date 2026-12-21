@@ -8,17 +8,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
 
-  <!-- ===== Google Tag Manager ===== -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MGCBKJBJ"></script>
-
-  <!-- ===== Google tag (gtag.js) - Google Ads ===== -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18622901638"></script>
+  <!-- ===== Google Tag (gtag.js) - العلامة الشاملة الجديدة ===== -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-5W35BTG4"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'AW-18622901638');
-    gtag('config', 'GTM-MGCBKJBJ');
+    gtag('config', 'GTM-5W35BTG4');
+    gtag('config', 'AW-18648466677');
+  </script>
+
+  <!-- ===== Event snippet for احمد جمعة conversion page ===== -->
+  <script>
+    gtag('event', 'conversion', {'send_to': 'AW-18648466677/a0daCNSEwdEdEPWJpLxF'});
   </script>
 
   <style>
@@ -351,11 +353,6 @@
 </head>
 <body>
 
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MGCBKJBJ"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
-
   <!-- الهيدر الرئيسي -->
   <header class="main-header">
     <div class="logo-emblem">
@@ -417,45 +414,19 @@
     © 2025 فني صحي – سباك محترف | رقم فني صحي: 95526512
   </footer>
 
-  <!-- ===== Event snippet for conversions (Google Ads) ===== -->
+  <!-- ===== تتبع التحويلات عند الضغط على أزرار الاتصال / واتساب ===== -->
   <script>
-    // التحويل الأساسي لجهة الاتصال (contact conversion)
-    // يتم تفعيله عند الضغط على أي زر اتصال أو واتساب
-
-    function trackConversion() {
-      if (typeof gtag === 'function') {
-        // تحويل جهة الاتصال الأساسي
-        gtag('event', 'conversion', {
-          'send_to': 'AW-18622901638/lDJVCNbB9ccdEIbbi7BF'
-        });
-        // تحويل إضافي (احمد جمعة غالي)
-        gtag('event', 'conversion', {
-          'send_to': 'AW-18622901638/YigOCOKa-McdEIbbi7BF'
-        });
-      }
-    }
-
-    // ربط جميع الأزرار ذات data-track
     document.addEventListener('DOMContentLoaded', function () {
       var trackableButtons = document.querySelectorAll('[data-track]');
       trackableButtons.forEach(function (btn) {
-        btn.addEventListener('click', function (e) {
-          // تفعيل التحويل دون منع السلوك الافتراضي (الاتصال / فتح واتساب)
-          trackConversion();
+        btn.addEventListener('click', function () {
+          if (typeof gtag === 'function') {
+            gtag('event', 'conversion', {
+              'send_to': 'AW-18648466677/a0daCNSEwdEdEPWJpLxF'
+            });
+          }
         });
       });
-    });
-  </script>
-
-  <!-- ===== Page-view conversion (اختياري) – يُفعَّل عند تحميل الصفحة ===== -->
-  <script>
-    // تفعيل حدث التحويل عند تحميل الصفحة (يمكن حذفه إن أردت التحويل فقط عند الضغط)
-    window.addEventListener('load', function () {
-      if (typeof gtag === 'function') {
-        gtag('event', 'conversion', {
-          'send_to': 'AW-18622901638/lDJVCNbB9ccdEIbbi7BF'
-        });
-      }
     });
   </script>
 
